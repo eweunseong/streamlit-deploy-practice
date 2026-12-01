@@ -12,7 +12,7 @@ st.set_page_config(
 st.title("Data Dashboard")
 
 # 짧은 설명 표시
-st.write("Python streamlit 클로드 디벨롭 버전.")
+st.write("Python streamlit 예시.")
 
 # 성능 향상을 위해 로드한 데이터 캐싱
 @st.cache_data
