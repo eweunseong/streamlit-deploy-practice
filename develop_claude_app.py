@@ -263,12 +263,12 @@ def get_category_figs(key, _filtered):
         x="category",
         y="count",
         color="risk_level",
-        barnorm="percent",
         category_orders={"risk_level": levels},
         color_discrete_map=LEVEL_COLORS,
         title="Level by category (share %)"
     )
-    share_fig.update_layout(yaxis_title="percent")
+    # barnorm은 px.bar 인자가 아니라 레이아웃 속성이므로 update_layout으로 지정
+    share_fig.update_layout(barnorm="percent", yaxis_title="percent")
     return count_fig, share_fig
 
 # 산점도 생성 (X 변수별)
