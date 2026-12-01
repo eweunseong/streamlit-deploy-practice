@@ -339,7 +339,7 @@ def get_csv(key, _filtered):
 st.title("Data Dashboard")
 
 # 짧은 설명 표시
-st.write("Python streamlit 예시.")
+st.write("Python streamlit 클로드 디벨롭 버전.")
 
 # 섹션 제목 표시
 st.subheader("Data Preview")
